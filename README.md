@@ -1,7 +1,8 @@
 <h1 align="center">Hi 👋, I'm shamsher kc</h1>
 <h3 align="center">A passionate software engineer from Japan</h3>
 
-- 🔭 I’m currently working at **Rakuten Mobile**
+- 🔭 I’m currently working as **freelancer**
+- 🔭 I have worked as software engineer at **Rakuten Mobile and prologic solution**
 
 - 🌱 I’m currently learning **Generative AI**
 
